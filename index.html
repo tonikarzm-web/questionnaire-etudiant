@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questionnaire Étudiant – Algorithmique & Pascal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress-bar"></div>
+  
+  <button class="floating-btn" id="scrollTopBtn">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <div class="wrapper">
+    <h1>🧠 Questionnaire Étudiant – Algorithmique & Pascal</h1>
+   <form id="questionnaireForm" action="https://api.sheetmonkey.io/form/2x9yHGEyZdmVr3xzAR3L4D" method="POST">
+
+
+      <!-- 1. Profil de l'étudiant -->
+      <section data-section="1">
+        <h2><i class="fas fa-user-graduate"></i> 1. Profil de l'étudiant</h2>
+        <label>Filière et spécialité :</label>
+        <input type="text" name="filiere" placeholder="Ex : Informatique, Génie logiciel..." required class="pulse">
+
+        <p>Avez-vous déjà étudié l'algorithmique avant l'université ?</p>
+        <label><input type="radio" name="etude_algo" value="Oui"> Oui</label>
+        <label><input type="radio" name="etude_algo" value="Non"> Non</label>
+
+        <p>Votre niveau actuel en algorithmique :</p>
+        <label><input type="radio" name="niveau_algo" value="Débutant"> Débutant</label>
+        <label><input type="radio" name="niveau_algo" value="Intermédiaire"> Intermédiaire</label>
+        <label><input type="radio" name="niveau_algo" value="Avancé"> Avancé</label>
+      </section>
+
+      <!-- 2. Expérience d'apprentissage actuelle -->
+      <section data-section="2">
+        <h2><i class="fas fa-lightbulb"></i> 2. Expérience d'apprentissage actuelle</h2>
+
+        <p>Quelle est votre principale difficulté en algorithmique ?</p>
+        <label><input type="checkbox" name="difficulte_algo" value="Comprendre la logique"> Comprendre la logique des algorithmes</label>
+        <label><input type="checkbox" name="difficulte_algo" value="Traduire en Pascal"> Traduire un algorithme en langage Pascal</label>
+        <label><input type="checkbox" name="difficulte_algo" value="Faire des exercices"> Faire des exercices pratiques</label>
+        <label><input type="checkbox" name="difficulte_algo" value="Manque de supports"> Manque de supports ou d'exemples clairs</label>
+        <label><input type="checkbox" name="difficulte_algo" value="Autre"> Autre : <input type="text" name="difficulte_autre"></label>
+
+        <p>Comment apprenez-vous actuellement le langage Pascal ?</p>
+        <label><input type="checkbox" name="methode_apprentissage" value="Cours université"> Avec les cours de l'université</label>
+        <label><input type="checkbox" name="methode_apprentissage" value="Vidéos en ligne"> À travers des vidéos ou tutoriels</label>
+        <label><input type="checkbox" name="methode_apprentissage" value="Autonome"> En pratiquant seul(e)</label>
+        <label><input type="checkbox" name="methode_apprentissage" value="Autre"> Autre : <input type="text" name="apprentissage_autre"></label>
+
+        <p>Qu'est-ce qui rend l'apprentissage de Pascal difficile selon vous ?</p>
+        <label><input type="checkbox" name="probleme_pascal" value="Syntaxe"> La syntaxe du langage</label>
+        <label><input type="checkbox" name="probleme_pascal" value="Manque d'exemples"> Le manque d'exemples</label>
+        <label><input type="checkbox" name="probleme_pascal" value="Erreurs de compilation"> Les erreurs de compilation</label>
+        <label><input type="checkbox" name="probleme_pascal" value="Manque de pratique"> Le manque de pratique</label>
+      </section>
+
+      <!-- 3. Attentes vis-à-vis de la plateforme -->
+      <section data-section="3">
+        <h2><i class="fas fa-laptop-code"></i> 3. Attentes vis-à-vis de la plateforme éducative</h2>
+
+        <p>Quels types de contenus souhaitez-vous trouver ?</p>
+        <label><input type="checkbox" name="contenu_souhaite" value="Cours interactifs"> Cours interactifs</label>
+        <label><input type="checkbox" name="contenu_souhaite" value="Exercices corrigés"> Exercices corrigés</label>
+        <label><input type="checkbox" name="contenu_souhaite" value="Quiz"> Quiz et évaluations</label>
+        <label><input type="checkbox" name="contenu_souhaite" value="Suivi"> Suivi de progression</label>
+        <label><input type="checkbox" name="contenu_souhaite" value="Forum"> Forum ou chat entre étudiants</label>
+
+        <p>Préférez-vous apprendre à travers :</p>
+        <label><input type="radio" name="style_apprentissage" value="Vidéos"> Des vidéos explicatives</label>
+        <label><input type="radio" name="style_apprentissage" value="Animations"> Des animations interactives</label>
+        <label><input type="radio" name="style_apprentissage" value="Texte"> Du texte avec illustrations</label>
+        <label><input type="radio" name="style_apprentissage" value="Exercices"> Des exercices pratiques</label>
+
+        <p>Quelle fonctionnalité vous semble la plus importante ?</p>
+        <label><input type="checkbox" name="fonctionnalite_importante" value="Espace personnel"> Espace personnel avec suivi</label>
+        <label><input type="checkbox" name="fonctionnalite_importante" value="Interface simple"> Interface simple et claire</label>
+        <label><input type="checkbox" name="fonctionnalite_importante" value="Notifications"> Notifications ou rappels</label>
+        <label><input type="checkbox" name="fonctionnalite_importante" value="Mode sombre"> Mode sombre / clair</label>
+      </section>
+
+      <!-- 4. Interface et expérience utilisateur -->
+      <section data-section="4">
+        <h2><i class="fas fa-palette"></i> 4. Interface et expérience utilisateur</h2>
+        <p>Quelle interface préférez-vous pour apprendre ?</p>
+        <label><input type="radio" name="interface_preferee" value="Moderne"> Style moderne (avec icônes, couleurs...)</label>
+        <label><input type="radio" name="interface_preferee" value="Classique"> Style classique (sobre et simple)</label>
+        <label><input type="radio" name="interface_preferee" value="Peu importe"> Peu importe</label>
+
+        <p>Sur quel appareil utilisez-vous le plus la plateforme ?</p>
+        <label><input type="radio" name="appareil_utilise" value="Ordinateur"> Ordinateur portable</label>
+        <label><input type="radio" name="appareil_utilise" value="Téléphone"> Téléphone</label>
+        <label><input type="radio" name="appareil_utilise" value="Tablette"> Tablette</label>
+
+        <p>Que signifie pour vous une "bonne expérience utilisateur" ?</p>
+        <label><input type="checkbox" name="experience_utilisateur" value="Navigation facile"> Navigation facile</label>
+        <label><input type="checkbox" name="experience_utilisateur" value="Contenu organisé"> Contenu bien organisé</label>
+        <label><input type="checkbox" name="experience_utilisateur" value="Interface agréable"> Interface agréable</label>
+        <label><input type="checkbox" name="experience_utilisateur" value="Performance"> Rapidité et performance</label>
+      </section>
+
+      <!-- 5. Suggestions -->
+      <section data-section="5">
+        <h2><i class="fas fa-comments"></i> 5. Suggestions et remarques</h2>
+        <textarea name="suggestions" rows="4" placeholder="Vos remarques ou suggestions..."></textarea>
+
+        <p>Seriez-vous intéressé(e) à tester la plateforme avant sa mise en ligne ?</p>
+        <label><input type="radio" name="interet_test" value="Oui"> Oui</label>
+        <label><input type="radio" name="interet_test" value="Non"> Non</label>
+      </section>
+
+      <button type="submit" class="submit-btn">
+        <span class="btn-text"><i class="fas fa-paper-plane"></i> Envoyer mes réponses</span>
+      </button>
+      <p id="message"></p>
+    </form>
+  </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
